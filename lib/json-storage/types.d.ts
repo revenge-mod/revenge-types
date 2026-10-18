@@ -1,4 +1,4 @@
-import { a as AnyObject } from "../../types-CaDll09F.js";
+import { a as AnyObject } from "../../types-JR1bpl3_.js";
 import { JsonStorage, JsonStorageOptions } from "../json-storage.js";
 //#region lib/json-storage/src/types.d.ts
 declare module '@revenge-mod/plugins/types' {

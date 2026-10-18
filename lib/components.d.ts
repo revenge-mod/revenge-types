@@ -1,4 +1,4 @@
-import { G as DiscordModules } from "../types-CaDll09F.js";
+import { G as DiscordModules } from "../types-JR1bpl3_.js";
 import FormSwitch from "./components/FormSwitch.js";
 import Page from "./components/Page.js";
 import SearchInput from "./components/SearchInput.js";

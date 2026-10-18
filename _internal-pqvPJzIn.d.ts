@@ -1,5 +1,5 @@
-import { dt as noop } from "./types-CaDll09F.js";
-import { n as SettingsModulesLoadedSubscription, r as SettingsSection, t as SettingsItem } from "./index-DC9CcdJA.js";
+import { dt as noop } from "./types-JR1bpl3_.js";
+import { n as SettingsModulesLoadedSubscription, r as SettingsSection, t as SettingsItem } from "./index-Bz6pkYn1.js";
 declare namespace _internal_d_exports {
   export { sConfig, sRefresher, sSections, sSubscriptions };
 }

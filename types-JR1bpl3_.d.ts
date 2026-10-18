@@ -256,7 +256,7 @@ declare namespace DiscordModules {
     }
     interface ToastActionCreators {
       open(key: string, options: {
-        text: string;
+        text: ReactNode;
         icon?: Components.BaseIconImage | {
           alt: string;
           src: string;
@@ -275,6 +275,7 @@ declare namespace DiscordModules {
         /** Discord semantic color token. */
         secondaryIconColor?: any;
         variant?: 'default' | 'success' | 'critical';
+        duration?: number;
       }): void;
       /** @deprecated Use the other overload on 350204+ */
       open(options: {

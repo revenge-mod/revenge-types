@@ -1,4 +1,4 @@
-import { G as DiscordModules } from "../../types-CaDll09F.js";
+import { G as DiscordModules } from "../../types-JR1bpl3_.js";
 //#region lib/components/src/TableRowAssetIcon.d.ts
 export default function TableRowAssetIcon(props: TableRowAssetIconProps): import("react").JSX.Element;
 export type TableRowAssetIconProps = Omit<DiscordModules.Components.TableRowIconProps, 'source'> & ({

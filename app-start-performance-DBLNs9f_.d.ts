@@ -1,5 +1,5 @@
-import { G as DiscordModules } from "./types-CaDll09F.js";
-import { t as FluxEventDispatchPatch } from "./dispatcher-DVUtxlsC.js";
+import { G as DiscordModules } from "./types-JR1bpl3_.js";
+import { t as FluxEventDispatchPatch } from "./dispatcher-C43Q4Z_j.js";
 declare namespace flux_d_exports {
   export { fPatches, fPatchesAll };
 }

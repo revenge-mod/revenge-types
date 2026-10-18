@@ -1,4 +1,4 @@
-import { G as DiscordModules } from "../../types-CaDll09F.js";
+import { G as DiscordModules } from "../../types-JR1bpl3_.js";
 //#region lib/components/src/Page.d.ts
 export default function Page(props: DiscordModules.Components.StackProps): import("react").JSX.Element;
 //#endregion

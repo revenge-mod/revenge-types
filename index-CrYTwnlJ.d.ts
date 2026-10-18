@@ -1,6 +1,6 @@
-import { G as DiscordModules } from "./types-CaDll09F.js";
-import { a as PluginApiExtensionsOptions, b as UnscopedPreInitPluginApi, f as PluginManifest, g as PluginVersion, m as PluginOptionsFactory, n as Plugin, p as PluginOptions, s as PluginCleanup, v as UnscopedInitPluginApi, y as UnscopedPluginApi } from "./types-Bl3IFtVP.js";
-import { i as MethodResult, n as MethodArgs, r as MethodName } from "./index-CuD5cgod.js";
+import { G as DiscordModules } from "./types-JR1bpl3_.js";
+import { a as PluginApiExtensionsOptions, b as UnscopedPreInitPluginApi, f as PluginManifest, g as PluginVersion, m as PluginOptionsFactory, n as Plugin, p as PluginOptions, s as PluginCleanup, v as UnscopedInitPluginApi, y as UnscopedPluginApi } from "./types-CNq7_Rm1.js";
+import { i as MethodResult, n as MethodArgs, r as MethodName } from "./index-Brwo4g9R.js";
 declare namespace index_d_exports$1 {
   export { guardIndexInitialized, pUnscopedApi, spreadDescriptors };
 }
@@ -105,7 +105,13 @@ declare class PluginSystemError extends PluginError {
 //#endregion
 //#region lib/plugins/src/_internal/types.d.ts
 type AnyPlugin = Plugin<any, any>;
-type InternalPluginManifest = Omit<PluginManifest, 'version' | 'format' | 'dependencies'> & Partial<Pick<PluginManifest, 'version' | 'format' | 'dependencies'>> & InternalPluginManifestExtras;
+type InternalPluginManifest = Omit<PluginManifest, 'version' | 'format' | 'dependencies'> & Partial<Pick<PluginManifest, 'format' | 'dependencies'>> & {
+  /**
+   * Plugin version. Defaults to the bundle version.
+   * Only stubs (see {@link InternalPluginManifestExtras.defaultSource}) may set it in `manifest.json`, as a string like `1.0.0`.
+   */
+  version?: PluginManifest['version'] | string;
+} & InternalPluginManifestExtras;
 /** Extra keys from an internal plugin's `manifest.json` for the build and registration system. */
 interface InternalPluginManifestExtras {
   /**
@@ -421,7 +427,12 @@ declare function registerInternalPlugin<O extends PluginApiExtensionsOptions>(ma
  * The plugin cannot run until its implementation is registered via {@link registerInternalPlugin}.
  */
 declare function registerInternalManifest(manifest: InternalPluginManifest): string;
-declare function unregisterPlugin(plugin: AnyPlugin): void;
+/**
+ * Removes a registered plugin.
+ *
+ * @param keepFlags Retains slot flags. Ysed fior when an installed copy replaces a bundled stub with the same ID.
+ */
+declare function unregisterPlugin(plugin: AnyPlugin, keepFlags?: boolean): void;
 /** Internal metadata for registered plugin. Throws when unregistered. */
 declare function getInternalPluginMeta(plugin: AnyPlugin): InternalPluginMeta;
 //#endregion
